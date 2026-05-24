@@ -10,5 +10,4 @@ Android application made with Jetpack Compose.
 
 
 
-<video src="demo/demo.mp4" controls width="300"></video>
-
+[Watch demo video](demo/demo.mp4)
